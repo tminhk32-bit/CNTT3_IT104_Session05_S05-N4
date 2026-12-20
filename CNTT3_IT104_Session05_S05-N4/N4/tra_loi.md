@@ -1,6 +1,6 @@
-#Báo cáo kiểm tra phông chữ — Tiệm may áo dài Lụa Mây (N4)
+# Báo cáo kiểm tra phông chữ — Tiệm may áo dài Lụa Mây (N4)
 
-#1. Số tệp phông thẻ Network tải về ở mỗi trang (lọc Font, tắt bộ nhớ đệm)
+# 1. Số tệp phông thẻ Network tải về ở mỗi trang (lọc Font, tắt bộ nhớ đệm)
 
 *Trang `index.html`: 5 tệp
 
